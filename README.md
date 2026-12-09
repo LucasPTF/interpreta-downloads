@@ -4,7 +4,7 @@
 
 **Tradutor automático de conversas do Second Life** — gratuito.
 
-> Interpreta é um programa independente. Não é afiliado, patrocinado ou endossado pela Linden Lab (Second Life®) nem pelos desenvolvedores do Aurora Viewer.
+> Interpreta é um programa independente. Não é afiliado, patrocinado ou endossado pela Linden Lab (Second Life®) nem pelos desenvolvedores do Aurora Viewer ou do Firestorm.
 
 [Português](#português) · [English](#english)
 
@@ -14,14 +14,16 @@
 
 ### O que é
 
-O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e mostra as mensagens recebidas já traduzidas para o português, numa janela própria (tema escuro, ótima para segundo monitor). Para responder, você digita em português e ele traduz e envia no idioma da conversa (inglês ou espanhol, detectado automaticamente), direto no Aurora, por atalho de teclado.
+O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e do **Firestorm** e mostra as mensagens recebidas já traduzidas para o português, numa janela própria (tema escuro moderno ou claro, ótima para segundo monitor). Para responder, você digita em português e ele traduz e envia no idioma da conversa (inglês ou espanhol, detectado automaticamente), direto no viewer, por atalho de teclado.
 
-*(capturas de tela em breve)*
+![Interpreta escuro](capturas/main-dark.png)
+
+![Interpreta claro](capturas/main-light.png)
 
 ### Requisitos
 
 - Windows 10 ou 11 (usa o .NET Framework 4, que já vem no Windows).
-- Aurora Viewer (hoje o programa lê os arquivos de chat do Aurora).
+- Aurora Viewer **ou** Firestorm (o programa lê os arquivos de chat dos dois; em Configurações → Viewer você escolhe Automático, Aurora ou Firestorm).
 - Uma conexão com a internet. Para melhor qualidade, uma chave de API gratuita ou paga de um dos serviços abaixo (opcional: o "Google grátis" funciona sem chave).
 
 ### Download
@@ -33,9 +35,9 @@ O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e mostra as me
 1. Descompacte o ZIP em qualquer pasta (não precisa instalar).
 2. Execute `Interpreta.exe`. Na primeira vez, um assistente pede o motor de tradução e a chave de API.
 3. Marque **Traduzir** nas conversas que quiser (lista da esquerda).
-4. Para responder, digite em português no campo de chat do Aurora e use o atalho abaixo.
+4. Para responder, digite em português no campo de chat do viewer (Aurora ou Firestorm) e use o atalho abaixo.
 
-### Atalhos (com o Aurora em primeiro plano)
+### Atalhos (com o Aurora ou o Firestorm em primeiro plano)
 
 | Atalho | Ação |
 |---|---|
@@ -63,13 +65,13 @@ Links para criar chaves: [Gemini](https://aistudio.google.com/apikey) · [Claude
 ### Privacidade
 
 - As mensagens das conversas **marcadas para tradução** são enviadas ao serviço de tradução que você escolheu (com os motores de IA, também até 6 mensagens anteriores como contexto, se a opção estiver ligada). Não use em conversas que não possam sair do seu computador.
-- O programa só **lê** os arquivos do Aurora; não os altera.
+- O programa só **lê** os arquivos do Aurora e do Firestorm; não os altera.
 - As chaves de API ficam criptografadas (DPAPI do Windows, usuário atual) em `%APPDATA%\Interpreta\config.json`. O programa não tem telemetria nem servidor próprio. A única conexão além dos serviços de tradução é a verificação opcional de novas versões (GitHub), que pode ser desligada em Configurações.
 
 ### Avisos do Windows e antivírus
 
 - O executável **não é assinado digitalmente**. O SmartScreen pode mostrar "Editor desconhecido": clique em **Mais informações → Executar assim mesmo**.
-- Alguns antivírus podem alertar porque o programa **simula teclas** (Ctrl+A/C/V e Enter) para enviar a tradução ao Aurora. Se necessário, adicione uma exceção para `Interpreta.exe`.
+- Alguns antivírus podem alertar porque o programa **simula teclas** (Ctrl+A/C/V e Enter) para enviar a tradução ao viewer. Se necessário, adicione uma exceção para `Interpreta.exe`.
 
 ### Licença (resumo)
 
@@ -81,16 +83,18 @@ Gratuito para uso pessoal; redistribuição só pelo link oficial; proibido faze
 
 ### What it is
 
-Interpreta reads the private chats (IMs) of the **Aurora Viewer** (a Second Life® viewer) and shows incoming messages translated into Portuguese in its own window (dark theme, great for a second monitor). To reply, you type in Portuguese and it translates and sends the text in the chat's language (English or Spanish, detected automatically) straight into Aurora with a keyboard shortcut. The interface is in Brazilian Portuguese.
+Interpreta reads the private chats (IMs) of the **Aurora Viewer** and **Firestorm** (Second Life® viewers) and shows incoming messages translated into Portuguese in its own window (modern dark theme or light theme, great for a second monitor). To reply, you type in Portuguese and it translates and sends the text in the chat's language (English or Spanish, detected automatically) straight into the viewer with a keyboard shortcut. The interface is in Brazilian Portuguese.
 
-*(screenshots coming soon)*
+![Interpreta dark](capturas/main-dark.png)
 
-> Interpreta is an independent program. It is not affiliated with, sponsored or endorsed by Linden Lab (Second Life®) or by the developers of the Aurora Viewer.
+![Interpreta light](capturas/main-light.png)
+
+> Interpreta is an independent program. It is not affiliated with, sponsored or endorsed by Linden Lab (Second Life®) or by the developers of the Aurora Viewer or Firestorm.
 
 ### Requirements
 
 - Windows 10 or 11 (uses .NET Framework 4, built into Windows).
-- Aurora Viewer (currently the app reads Aurora's chat files).
+- Aurora Viewer **or** Firestorm (the app reads the chat files of both; pick Automatic, Aurora or Firestorm in Settings → Viewer).
 - Internet access. For best quality, a free or paid API key from one of the services below (optional: "Google free" works without a key).
 
 ### Download
@@ -101,10 +105,10 @@ Interpreta reads the private chats (IMs) of the **Aurora Viewer** (a Second Life
 
 1. Unzip anywhere (no installer).
 2. Run `Interpreta.exe`. On first run a wizard asks for a translation engine and API key.
-3. Tick **Traduzir** on the chats you want translated (left list).
-4. To reply, type in Portuguese in Aurora's chat box and press a shortcut.
+3. Switch on **Traduzir** on the chats you want translated (left list).
+4. To reply, type in Portuguese in the viewer's chat box (Aurora or Firestorm) and press a shortcut.
 
-### Hotkeys (Aurora must be the active window)
+### Hotkeys (Aurora or Firestorm must be the active window)
 
 | Hotkey | Action |
 |---|---|
@@ -133,7 +137,7 @@ Messages from the chats you enable are sent to the translation service you choos
 
 ### Windows and antivirus warnings
 
-The exe is **not code-signed**: SmartScreen may show "Unknown publisher" — click **More info → Run anyway**. Some antivirus tools may flag it because it **simulates keystrokes** to send the translation to Aurora; add an exception if needed.
+The exe is **not code-signed**: SmartScreen may show "Unknown publisher" — click **More info → Run anyway**. Some antivirus tools may flag it because it **simulates keystrokes** to send the translation to the viewer; add an exception if needed.
 
 ### License (summary)
 
