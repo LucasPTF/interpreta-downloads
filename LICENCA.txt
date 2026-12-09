@@ -1,0 +1,60 @@
+INTERPRETA - LICENCA DE USO (FREEWARE) / FREEWARE LICENSE
+Copyright (c) 2026 Interpreta. Todos os direitos reservados. / All rights reserved.
+
+PORTUGUES
+---------
+1. Uso gratuito. Voce pode usar o Interpreta gratuitamente, para uso pessoal e
+   nao comercial, em quantos computadores seus quiser.
+2. Redistribuicao. O programa so pode ser distribuido pelo link oficial de
+   downloads (https://github.com/LucasPTF/interpreta-downloads/releases/latest).
+   Nao e permitido hospedar, redistribuir, empacotar ou vender o programa em
+   outros locais sem autorizacao por escrito do autor.
+3. Restricoes. E proibido fazer engenharia reversa, descompilar, desmontar,
+   modificar o programa, remover avisos de direitos autorais ou revende-lo.
+   O codigo-fonte nao e disponibilizado.
+4. Sem garantia. O programa e fornecido "como esta", sem garantia de qualquer
+   tipo, expressa ou implicita, incluindo adequacao a uma finalidade ou
+   funcionamento ininterrupto. O programa depende do formato dos arquivos do
+   Aurora Viewer e de servicos de terceiros, e pode deixar de funcionar.
+5. Responsabilidade. O autor nao se responsabiliza por danos, perdas, custos
+   (inclusive cobrancas de servicos de traducao pagos), suspensao de contas ou
+   qualquer consequencia do uso do programa. Voce usa por sua conta e risco.
+6. Servicos de terceiros. As traducoes sao feitas por servicos de terceiros
+   (Google, Anthropic, OpenAI e compatíveis, DeepL, Microsoft e outros). Os
+   termos, precos, limites e politicas de privacidade desses servicos se aplicam
+   e sao de sua responsabilidade, inclusive o uso das suas chaves de API.
+7. Marcas. Interpreta e um programa independente e nao e afiliado, patrocinado
+   ou endossado pela Linden Lab (Second Life) nem pelos desenvolvedores do
+   Aurora Viewer. Second Life e marca registrada da Linden Research, Inc.
+   Os demais nomes pertencem aos seus respectivos donos.
+8. Ao usar o programa voce concorda com estes termos. O autor pode atualizar
+   esta licenca em novas versoes.
+
+ENGLISH
+-------
+1. Free of charge. You may use Interpreta free of charge for personal,
+   non-commercial purposes on as many of your own computers as you like.
+2. Redistribution. The program may only be distributed through the official
+   download link (https://github.com/LucasPTF/interpreta-downloads/releases/latest).
+   You may not host, redistribute, repackage or sell it elsewhere without the
+   author's written permission.
+3. Restrictions. You may not reverse engineer, decompile, disassemble or modify
+   the program, remove copyright notices, or resell it. Source code is not
+   provided.
+4. No warranty. The program is provided "as is", without warranty of any kind,
+   express or implied, including fitness for a particular purpose or
+   uninterrupted operation. It depends on the Aurora Viewer file format and on
+   third-party services and may stop working.
+5. Liability. The author is not liable for any damages, losses, costs (including
+   charges from paid translation services), account suspensions or any other
+   consequence of using the program. Use it at your own risk.
+6. Third-party services. Translations are performed by third-party services
+   (Google, Anthropic, OpenAI and compatible providers, DeepL, Microsoft and
+   others). Their terms, prices, limits and privacy policies apply and are your
+   responsibility, including the use of your own API keys.
+7. Trademarks. Interpreta is an independent program and is not affiliated with,
+   sponsored or endorsed by Linden Lab (Second Life) or the developers of the
+   Aurora Viewer. Second Life is a registered trademark of Linden Research, Inc.
+   All other names belong to their respective owners.
+8. By using the program you accept these terms. The author may update this
+   license in future versions.
