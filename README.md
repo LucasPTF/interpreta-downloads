@@ -24,6 +24,7 @@ O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e do **Firesto
 
 - Windows 10 ou 11 (usa o .NET Framework 4, que já vem no Windows).
 - Aurora Viewer **ou** Firestorm (o programa lê os arquivos de chat dos dois; em Configurações → Viewer você escolhe Automático, Aurora ou Firestorm).
+- Uma **conta gratuita do Interpreta** (usuário e senha; sem pagamento), que você cria na primeira abertura do programa.
 - Uma conexão com a internet. Para melhor qualidade, uma chave de API gratuita ou paga de um dos serviços abaixo (opcional: o "Google grátis" funciona sem chave).
 
 ### Download
@@ -33,7 +34,7 @@ O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e do **Firesto
 ### Início rápido
 
 1. Descompacte o ZIP em qualquer pasta (não precisa instalar).
-2. Execute `Interpreta.exe`. Na primeira vez, um assistente pede o motor de tradução e a chave de API.
+2. Execute `Interpreta.exe`. Na primeira vez, **crie sua conta gratuita** (ou entre, se já tem). Em seguida, um assistente pede o motor de tradução e a chave de API.
 3. Marque **Traduzir** nas conversas que quiser (lista da esquerda).
 4. Para responder, digite em português no campo de chat do viewer (Aurora ou Firestorm) e use o atalho abaixo.
 
@@ -66,7 +67,9 @@ Links para criar chaves: [Gemini](https://aistudio.google.com/apikey) · [Claude
 
 - As mensagens das conversas **marcadas para tradução** são enviadas ao serviço de tradução que você escolheu (com os motores de IA, também até 6 mensagens anteriores como contexto, se a opção estiver ligada). Não use em conversas que não possam sair do seu computador.
 - O programa só **lê** os arquivos do Aurora e do Firestorm; não os altera.
-- As chaves de API ficam criptografadas (DPAPI do Windows, usuário atual) em `%APPDATA%\Interpreta\config.json`. O programa não tem telemetria nem servidor próprio. A única conexão além dos serviços de tradução é a verificação opcional de novas versões (GitHub), que pode ser desligada em Configurações.
+- As chaves de API ficam criptografadas (DPAPI do Windows, usuário atual) em `%APPDATA%\Interpreta\config.json`. O programa não tem telemetria. As únicas conexões além dos serviços de tradução são a conta do Interpreta (descrita abaixo) e a verificação opcional de novas versões (GitHub), que pode ser desligada em Configurações.
+
+**Conta e privacidade.** O Interpreta exige uma conta gratuita (cadastro com usuário e senha; o e-mail é opcional). O servidor do Interpreta guarda apenas: o nome de usuário, o e-mail (se você informar), a senha em forma criptografada (hash; nunca a senha em si) e datas de acesso (criação da conta e último login), além de um identificador anônimo do aparelho e a versão do programa. **As mensagens das suas conversas NUNCA são enviadas ao servidor do Interpreta**; elas só vão ao serviço de tradução que você escolheu. Para excluir a conta, abra Configurações → Conta → **Excluir conta** (pede sua senha): os dados da conta são apagados do servidor. Se esquecer a senha, peça a redefinição ao suporte pela página de downloads (ainda não há recuperação automática por e-mail).
 
 ### Avisos do Windows e antivírus
 
@@ -95,6 +98,7 @@ Interpreta reads the private chats (IMs) of the **Aurora Viewer** and **Firestor
 
 - Windows 10 or 11 (uses .NET Framework 4, built into Windows).
 - Aurora Viewer **or** Firestorm (the app reads the chat files of both; pick Automatic, Aurora or Firestorm in Settings → Viewer).
+- A **free Interpreta account** (username and password; no payment), which you create the first time you open the program.
 - Internet access. For best quality, a free or paid API key from one of the services below (optional: "Google free" works without a key).
 
 ### Download
@@ -104,7 +108,7 @@ Interpreta reads the private chats (IMs) of the **Aurora Viewer** and **Firestor
 ### Quick start
 
 1. Unzip anywhere (no installer).
-2. Run `Interpreta.exe`. On first run a wizard asks for a translation engine and API key.
+2. Run `Interpreta.exe`. On first run, **create your free account** (or sign in). Then a wizard asks for a translation engine and API key.
 3. Switch on **Traduzir** on the chats you want translated (left list).
 4. To reply, type in Portuguese in the viewer's chat box (Aurora or Firestorm) and press a shortcut.
 
@@ -133,7 +137,9 @@ If the chosen engine fails or runs out of quota, Interpreta translates that mess
 
 ### Privacy
 
-Messages from the chats you enable are sent to the translation service you choose (AI engines also receive up to 6 previous messages as context, if enabled). API keys are stored encrypted (Windows DPAPI, current user). There is no telemetry; the only other connection is an optional update check against GitHub (can be turned off in Settings).
+Messages from the chats you enable are sent to the translation service you choose (AI engines also receive up to 6 previous messages as context, if enabled). API keys are stored encrypted (Windows DPAPI, current user). There is no telemetry; the only other connections are the Interpreta account (below) and an optional update check against GitHub (can be turned off in Settings).
+
+**Account and privacy.** Interpreta requires a free account (username and password; email is optional). The Interpreta server stores only: the username, the email (if you give one), the password as a salted hash (never the password itself), access dates (account creation and last login), plus an anonymous device ID and the app version. **Your chat messages are NEVER sent to the Interpreta server**; they only go to the translation service you choose. To delete your account, open Settings → Conta → **Excluir conta** (asks for your password): the account data is erased from the server. If you forget your password, ask support to reset it via the downloads page (there is no automatic email recovery yet).
 
 ### Windows and antivirus warnings
 
