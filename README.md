@@ -36,7 +36,9 @@ O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e do **Firesto
 1. Descompacte o ZIP em qualquer pasta (não precisa instalar).
 2. Execute `Interpreta.exe`. Na primeira vez, **crie sua conta gratuita** (ou entre, se já tem); se você recebeu um **código de convite**, cole no campo "Código de convite" para liberar na hora. Sem código, a conta fica aguardando a aprovação do administrador. Depois de liberada, um assistente pede o motor de tradução e a chave de API.
 3. Marque **Traduzir** nas conversas que quiser (lista da esquerda).
-4. Para responder, digite em português no campo de chat do viewer (Aurora ou Firestorm) e use o atalho abaixo.
+4. Para responder, há duas formas:
+   - **Pela janela do Interpreta:** escreva em português e clique **Copiar**. A tradução vai para a área de transferência e aparece um card de prévia (o inglês pode ser editado); é só colar (**Ctrl+V**) na conversa certa dentro do viewer e apertar Enter. O app nunca envia sozinho, então a mensagem nunca cai na conversa errada.
+   - **Por atalho, direto no viewer:** digite em português no campo de chat do viewer (Aurora ou Firestorm) e use o atalho abaixo.
 
 ### Atalhos (com o Aurora ou o Firestorm em primeiro plano)
 
@@ -124,7 +126,9 @@ Interpreta reads the private chats (IMs) of the **Aurora Viewer** and **Firestor
 1. Unzip anywhere (no installer).
 2. Run `Interpreta.exe`. On first run, **create your free account** (or sign in); if you received an **invite code**, paste it into the "Código de convite" field to get access right away. Without a code, the account waits for the administrator's approval. Once it is enabled, a wizard asks for a translation engine and API key.
 3. Switch on **Traduzir** on the chats you want translated (left list).
-4. To reply, type in Portuguese in the viewer's chat box (Aurora or Firestorm) and press a shortcut.
+4. To reply, there are two ways:
+   - **From the Interpreta window:** type in Portuguese and click **Copy**. The translation goes to the clipboard and a preview card appears (the English text can be edited); just paste (**Ctrl+V**) into the right conversation inside the viewer and press Enter. The app never sends on its own, so the message never lands in the wrong conversation.
+   - **By hotkey, straight in the viewer:** type in Portuguese in the viewer's chat box (Aurora or Firestorm) and press a shortcut.
 
 ### Hotkeys (Aurora or Firestorm must be the active window)
 
