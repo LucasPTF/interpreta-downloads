@@ -31,6 +31,8 @@ O Interpreta lê as conversas privadas (IMs) do **Aurora Viewer** e do **Firesto
 
 **[Baixar a última versão](https://github.com/LucasPTF/interpreta-downloads/releases/latest)** (arquivo `Interpreta-<versão>-windows.zip`).
 
+**Atualização automática (a partir da 1.5.7):** quando sai versão nova, aparece o botão "Nova versão X — atualizar" no topo do app. Ele baixa o `Interpreta.exe` novo desta página, confere a assinatura oficial, troca o arquivo e reabre o programa. Conversas, configurações e chaves continuam. Os arquivos `Interpreta.exe` e `Interpreta.exe.sig` de cada versão servem para isso; para instalar pela primeira vez, use o `.zip`.
+
 ### Início rápido
 
 1. Descompacte o ZIP em qualquer pasta (não precisa instalar).
@@ -120,6 +122,8 @@ Interpreta reads the private chats (IMs) of the **Aurora Viewer** and **Firestor
 ### Download
 
 **[Get the latest version](https://github.com/LucasPTF/interpreta-downloads/releases/latest)** (`Interpreta-<version>-windows.zip`).
+
+**Automatic updates (from 1.5.7):** when a new version is out, a "New version X — update" button shows at the top of the app. It downloads the new `Interpreta.exe` from this page, checks the official signature, swaps the file and restarts. Chats, settings and keys are kept. Each release's `Interpreta.exe` and `Interpreta.exe.sig` are for this; for a first install, use the `.zip`.
 
 ### Quick start
 
